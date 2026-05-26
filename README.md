@@ -166,11 +166,3 @@ gradle/libs.versions.toml         # Version catalog
 
 No `INTERNET`, no storage, no location, no camera.
 
-## Production Notes
-
-- `fallbackToDestructiveMigration()` gated on `BuildConfig.DEBUG`. Release builds require explicit `Migration(N, N+1)` entries in `AuraDatabase.ALL_MIGRATIONS` when schema changes.
-- Portrait-locked via manifest (`android:screenOrientation="portrait"`).
-- Notification channel ID `daily_affirmation_v2` — bump suffix if importance level changes (Android refuses to upgrade existing channels).
-- 35+ bug patches across P0/P1/P2/P3 ranks landed during development (see `ai-logs/conversation_log.md` for full trail).
-
-
