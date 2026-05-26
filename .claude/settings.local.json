@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import json,sys; d=json.loads\\(sys.stdin.read\\(\\)\\); print\\(list\\(d.keys\\(\\)\\)\\); print\\(json.dumps\\(d,indent=2\\)[:2000]\\)\")",
+      "Bash(python)",
+      "Bash(wc -l \"D:\\\\\\\\8x_engineer\\\\\\\\app\\\\\\\\src\\\\\\\\main\\\\\\\\java\\\\\\\\com\\\\\\\\example\\\\\\\\ui\\\\\\\\AuraUi.kt\")",
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\\\\Java\" -ErrorAction Continue; Write-Output \"---\"; Get-ChildItem \"C:\\\\Program Files\\\\Android\" -ErrorAction Continue; Write-Output \"---\"; Get-ChildItem \"$env:LOCALAPPDATA\\\\Android\" -ErrorAction Continue)",
+      "PowerShell(cmd /c \"dir \"\"C:\\\\Program Files\\\\Android\\\\Android Studio\\\\jbr\"\"\")",
+      "Bash(export JAVA_HOME=\"/c/Program Files/Android/Android Studio/jbr\")",
+      "Bash(export PATH=\"$JAVA_HOME/bin:$PATH\")",
+      "Bash(./gradlew :app:assembleDebug --offline)"
+    ]
+  }
+}

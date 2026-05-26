@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Aura ring -->
+    <path
+        android:pathData="M54,21 A33,33 0 1 1 53.99,21 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#33E8C97A" />
+
+    <!-- Mid Aura ring -->
+    <path
+        android:pathData="M54,32 A22,22 0 1 1 53.99,32 Z"
+        android:strokeWidth="1"
+        android:strokeColor="#66E8C97A" />
+
+    <!-- Center Radiant Glow Lotus / Aura Circles -->
+    <path
+        android:pathData="M54,40 A14,14 0 1 1 53.99,40 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="40"
+                android:startY="40"
+                android:endX="68"
+                android:endY="68"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFE8B0" />
+                <item android:offset="1.0" android:color="#E8C97A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized flame / core leaf -->
+    <path
+        android:pathData="M54,36 C57,45 61,48 54,64 C47,48 51,45 54,36 Z"
+        android:fillColor="#FFFFFF"/>
+
+    <path
+        android:pathData="M54,42 C51,48 44,52 46,58 C48,64 52,64 54,64 C56,64 60,64 62,58 C64,52 57,48 54,42 Z"
+        android:fillColor="#33FFFFFF"/>
+
+</vector>

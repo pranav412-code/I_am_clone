@@ -1,0 +1,6 @@
+{
+  "name": "Aura",
+  "description": "Daily affirmations, custom categories, personalized notifications, reflection journal, and mindful streak calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
